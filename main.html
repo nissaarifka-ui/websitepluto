@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman main</title>
+    <style>
+        button{
+            width: 320px;
+            height: 40px;
+            border-radius: 15px;
+            margin-bottom: 35px;
+            text-align: center;
+            margin-top: -20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            margin-left: 5px;
+            margin-right: 15px;
+            background-color: #D8C5F0;
+            color:  #2a1d3b;
+            transition: 0.3s ease;
+        }
+        button:hover{
+            background-color: #2a1d3b;
+            color: #D8C5F0;
+            transform: translateY(-3px);
+            box-shadow: 0.4px 12px rgba(169, 169, 255, 0.4);
+        }
+        h2{
+            font-size: 30px;
+            font-family: 'Times New Roman';
+            color: #594475;
+            text-shadow: 2px 5px 10px ;
+        }
+        .teks {
+            font-size: 60px;
+            margin-top: -20px;
+            color: #594475;
+            text-shadow: 5px 10px 50px;
+        }
+    </style>
+</head>
+<body>
+   <h2>Tabel Monitoring</h2>
+   <p class="teks"><b>Pluto</b> Group</p>
+
+   <a href="halaman.html"><button>Group</button></a> 
+   <a href="video.html"><button>Simulasi</button></a>
+   <a href="index.html"><button>Keluar</button></a>
+   <table style="width: 105pc"; border="1">
+    <tr style="text-align: center;">
+        <td><b>NOMOR</b></td>
+        <td><b>KELOMPOK</b></td>
+        <td><b>IP Router1 (R1)</b></td>
+        <td><b>Switch R1</b></td>
+        <td><b>IP Router2 (R2)</b></td>
+        <td><b>Switch R2</b></td>
+        <td><b>IP Router3 (R3)</b></td>
+        <td><b>Switch R3</b></td>
+    </tr>
+    <tr style="text-align: center;">
+        <td>50</td>
+        <td>Pluto Group</td>
+        <td>192.168.50.1</td>
+        <td>192.168.51.1</td>
+        <td>192.168.50.2</td>
+        <td>192.168.53.1</td>
+        <td>192.168.50.3</td>
+        <td>192.168.56.1</td>
+    </tr>
+   </table>
+   <p> Pengujian</p>
+   <table style="width: 105pc;" border="1">
+    <tr>
+        <td style="width: 50px;"><b>No</b></td>
+        <td><b>LAST STATUS</b></td>
+        <td><b>SOURCE</b></td>
+        <td><b>DESTINATION</b></td>
+        <td><b>IP SOURCE</b></td>
+         <td><b>IP DESTINATION</b></td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"> 1</td>  
+      <td>Succesfull</td>
+      <td>Router0</td>
+      <td>Router1</td>
+      <td>192.168.50.1</td>
+      <td>192.168.50.2</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 2</td>
+        <td>Succesfull</td>
+        <td>Router0</td>
+        <td>Router2</td>
+        <td>192.168.50.1</td>
+        <td>192.168.50.3</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 3</td>
+        <td>Succesfull</td>
+        <td>Router2</td>
+        <td>Router1</td>
+        <td>192.168.50.3</td>
+        <td>192.168.50.2</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 4</td>
+        <td>Succesfull</td>
+        <td>Router0</td>
+        <td> VLAN PLUTO</td>
+        <td>192.168.50.1</td>
+        <td>192.168.51.2</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 5</td>
+        <td>Succesfull</td>
+        <td>Router0</td>
+        <td>VLAN ALTAN</td>
+        <td>192.168.50.1</td>
+        <td>192.168.52.5</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 6</td>
+        <td>Succesfull</td>
+        <td>Router0</td>
+        <td>PC 6 Router1</td>
+        <td>192.168.50.1</td>
+        <td>192.168.53.2</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 7</td>
+        <td>Succesfull</td>
+        <td>Router0</td>
+        <td>VLAN LAB</td>
+        <td>192.168.50.1</td>
+        <td>192.168.56.2</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 8</td>
+        <td>Succesfull</td>
+        <td>Router0</td>
+        <td>VLAN KANTOR</td>
+        <td>192.168.50.1</td>
+        <td>192.168.54.5</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 9</td>
+        <td>Succesfull</td>
+        <td>Router1</td>
+        <td>VLAN PLUTO</td>
+        <td>192.168.50.2</td>
+        <td>192.168.51.3</td>
+    </tr>
+        <td style="text-align: center;"> 10</td>
+        <td>Succesfull</td>
+        <td>Router1</td>
+        <td>VLAN ALTAN</td>
+        <td>192.168.50.2</td>
+        <td>192.168.52.6</td>
+    </td>
+    <tr>
+        <td style="text-align: center;"> 11</td>
+        <td>Succesfull</td>
+        <td>Router1</td>
+        <td>PC 7 Router1</td>
+        <td>192.168.50.2</td>
+        <td>192.168.53.3</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 12</td>
+        <td>Succesfull</td>
+        <td>Router1</td>
+        <td>VLAN LAB</td>
+        <td>192.168.50.2</td>
+        <td>192.168.56.3</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 13</td>
+        <td>Succesfull</td>
+        <td>Router1</td>
+        <td>VLAN KANTOR</td>
+        <td>192.168.50.2</td>
+        <td>192.168.54.6</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 14</td>
+        <td>Succesfull</td>
+        <td>Router2</td>
+        <td>VLAN PLUTO</td>
+        <td>192.168.50.3</td>
+        <td>192.168.51.4</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 15</td>
+        <td>Succesfull</td>
+        <td>Router2</td>
+        <td>VLAN ALTAN</td>
+        <td>192.168.50.3</td>
+        <td>192.168.52.7</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 16</td>
+        <td>Succesfull</td>
+        <td>Router2</td>
+        <td> Laptop0 Router1</td>
+        <td>192.168.50.3</td>
+        <td>192.168.53.4</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 17</td>
+        <td>Succesfull</td>
+        <td>Router2</td>
+        <td>VLAN LAB</td>
+        <td>192.168.50.3</td>
+        <td>192.168.56.4</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 18</td>
+        <td>Succesfull</td>
+        <td>Router2</td>
+        <td>VLAN KANTOR</td>
+        <td>192.168.50.3</td>
+        <td>192.168.54.5</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 19</td>
+        <td>Failed</td>
+        <td>VLAN PLUTO</td>
+        <td>VLAN ALTAN</td>
+        <td>192.168.51.4</td>
+        <td>192.168.52.6</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 20</td>
+        <td>Failed</td>
+        <td>VLAN PLUTO</td>
+        <td>VLAN LAB</td>
+        <td>192.168.51.4</td>
+        <td>192.168.53.3</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 21</td>
+        <td>Failed</td>
+        <td>VLAN PLUTO</td>
+        <td>VLAN KANTOR</td>
+        <td>192.168.51.4</td>
+        <td>192.168.54.5x</td>
+    </tr>
+    <tr>
+        <td style="text-align: center;"> 22</td>
+        <td>Failed</td>
+        <td>VLAN PLUTO</td>
+        <td>PC6 Router1</td>
+        <td>192.168.51.3</td>
+        <td>192.168.53.2</td>
+    </tr>
+   </table>
+   <p>Gambar Arsitektur Topologi</p>
+   <img src="jaringan.PNG">
+</body>
+</html>
